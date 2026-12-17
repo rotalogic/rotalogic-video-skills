@@ -14,8 +14,13 @@ Batas yang berlaku di sini:
   sendiri dan diimplementasikan dengan pipeline kita (HyperFrames + faster-whisper).
 - **Tidak** memakai file, template, font, SFX, skrip, atau aset apa pun dari repo itu.
   Repo aslinya juga butuh macOS (Vision untuk抠像/matting orang) + Remotion; kita di
-  Linux, jadi matting orang harus lewat jalur kita sendiri dan diuji dulu saat pertama
-  dipakai.
+  Linux. Matting jalur kita **sudah teruji 17 Des 2026**: rembg model
+  `u2net_human_seg` (library di `~/workspace/matting-libs`, model 176 MB di
+  `~/workspace/matting-test/models`) menghasilkan potongan orang bersih pada frame
+  asli Wildan (tepi rambut/telinga/bahu/mik rapi; demo
+  `~/workspace/matting-test/demo-ref06.jpg`, skrip `make_demo.py`). Biaya ±9 detik
+  per frame 720×1280 di CPU — untuk video, matting hanya segmen kata raksasa,
+  pertimbangkan matte 12 fps + interpolasi atau resolusi lebih rendah.
 - Hasil edit gaya ini untuk konten personal Wildan; jangan jual template/paket gaya ini
   sebagai produk tanpa izin penulis aslinya.
 
