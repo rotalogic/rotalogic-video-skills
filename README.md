@@ -1,7 +1,7 @@
 # RotaLogic Video Skills
 
 Kumpulan skill edit & produksi video milik Wildan (RotaLogic) dalam satu repo:
-8 skill produksi video + 7 gaya edit referensi (REF-01 s.d. REF-07) + panduan
+9 skill produksi video + 7 gaya edit referensi (REF-01 s.d. REF-07) + panduan
 pipeline kerja. Mesin rendernya **HyperFrames** (dependensi eksternal, lihat
 [Kebutuhan mesin](#kebutuhan-mesin)).
 
@@ -42,6 +42,7 @@ dengan elemen lainnya, dan kekurangannya disebutkan apa adanya.
 | `wrapped-video` | "Buatkan video wrapped rekap tahunan RotaLogic" |
 | `repo-launch-video` | "Buatkan video rilis untuk repo ini" |
 | `vibevideo-weiyu` | Sama dengan REF-06 / REF-07 di atas |
+| `video-sinematik` | "Buatkan video sinematik dari potongan video ini" (film pendek drama 1–2 menit dari klip + SFX/VFX) |
 
 ### 3. Yang terjadi sesudah perintah
 
@@ -70,7 +71,9 @@ rotalogic-video-skills/
 │   ├── whiteboard-animation/  gaya VideoScribe
 │   ├── isometric-animation/   adegan 2.5D isometrik
 │   ├── wrapped-video/         gaya Spotify Wrapped
-│   └── repo-launch-video/     video rilis dari repo software
+│   ├── repo-launch-video/     video rilis dari repo software
+│   ├── video-sinematik/       film pendek sinematik/drama dari potongan klip
+│   └── aset-edit-video/       indeks induk semua skill + gaya REF
 ├── styles/
 │   ├── REF-01 … REF-07        panduan gaya edit (markdown)
 │   └── thumbs/                pratinjau skematik REF-06/07 (buatan sendiri)
@@ -106,7 +109,8 @@ Ringkasnya (detail di [`docs/atribusi-lisensi.md`](docs/atribusi-lisensi.md)):
   **sakuraoxo-clio/weiyu-vibevideo-skills** karya 喂鱼 (sakuraoxo),
   **CC BY-NC-SA 4.0**: personal, non-komersial, wajib atribusi. Tidak ada file,
   template, font, atau SFX dari repo itu di sini.
-- `video-pembelajaran` dan panduan gaya REF-01 s.d. REF-05 adalah karya sendiri
+- `video-pembelajaran`, `video-sinematik`, `aset-edit-video`, dan panduan gaya
+  REF-01 s.d. REF-05 adalah karya sendiri
   untuk Wildan/RotaLogic.
 - Video referensi asli REF-01 s.d. REF-05 adalah karya pihak lain dan **tidak**
   disertakan di repo ini; yang ada hanya panduan gayanya.

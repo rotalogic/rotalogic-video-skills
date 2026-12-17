@@ -18,7 +18,7 @@ cukup dengan menyebut **"aset edit video"**, nama skill, atau kode REF.
   "Salin Perintah" menyalin perintah panggil persis.
 - Repo publik: https://github.com/rotalogic/rotalogic-video-skills
 
-## Skill produksi video (8)
+## Skill produksi video (9)
 
 Semua di `~/workspace/custom-skills/<nama>/SKILL.md` — baca SKILL.md-nya sebelum memakai.
 
@@ -32,6 +32,7 @@ Semua di `~/workspace/custom-skills/<nama>/SKILL.md` — baca SKILL.md-nya sebel
 | `isometric-animation` | Adegan 2.5D isometrik, exploded diagram, kota/stack iso | "Buatkan animasi isometrik …" |
 | `wrapped-video` | Gaya Spotify Wrapped / year-in-review / video data personal | "Buatkan video wrapped …" |
 | `repo-launch-video` | Video rilis 15–30 detik dari repo software + GIF README | "Buatkan video rilis untuk repo ini" |
+| `video-sinematik` | Film pendek sinematik/drama 1–2 menit dari potongan video + SFX/VFX (Drive): shot & tempo, grading LUT, letterbox, slow motion, dialog bersih, judul & kredit | "Buatkan video sinematik dari potongan video ini" |
 
 ## Gaya edit referensi (7)
 
@@ -58,6 +59,11 @@ REF-01 s.d. REF-05 juga di folder itu (karya pihak lain, jangan disebar sebagai 
 - Matting orang REF-06: rembg `u2net_human_seg` (`~/workspace/matting-libs`, model di
   `~/workspace/matting-test/models`), teruji bersih 17 Des 2026, ±9 dtk/frame CPU —
   matting hanya segmen kata raksasa.
+- Matting orang temporal (film): Robust Video Matting ONNX 15 MB
+  (`~/workspace/cinematic-libs/models/`), teruji 17 Des 2026 ±295 ms/frame
+  720×1280 CPU, matte stabil antar-frame. Pembersih dialog DeepFilterNet
+  (`~/workspace/cinematic-libs/bin/deep-filter`), 8 dtk audio ±1,7 dtk CPU.
+  LUT film .cube di `~/workspace/video-reference/luts/blackmagic-camera/`.
 - Alur baku: probe (jangan transpose video berotasi) → transkripsi → komposisi
   720×1280 → check 0 error → render via systemd → loudnorm −15 LUFS → verifikasi
   frame → kirim + laporan checklist ✅/🔄/⬜/⏸. Detail: repo publik
