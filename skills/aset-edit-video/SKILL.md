@@ -18,7 +18,7 @@ cukup dengan menyebut **"aset edit video"**, nama skill, atau kode REF.
   "Salin Perintah" menyalin perintah panggil persis.
 - Repo publik: https://github.com/rotalogic/rotalogic-video-skills
 
-## Skill produksi video (9)
+## Skill produksi video (10)
 
 Semua di `~/workspace/custom-skills/<nama>/SKILL.md` — baca SKILL.md-nya sebelum memakai.
 
@@ -33,6 +33,7 @@ Semua di `~/workspace/custom-skills/<nama>/SKILL.md` — baca SKILL.md-nya sebel
 | `wrapped-video` | Gaya Spotify Wrapped / year-in-review / video data personal | "Buatkan video wrapped …" |
 | `repo-launch-video` | Video rilis 15–30 detik dari repo software + GIF README | "Buatkan video rilis untuk repo ini" |
 | `video-sinematik` | Film pendek sinematik/drama 1–2 menit dari potongan video + SFX/VFX (Drive): shot & tempo, grading LUT, letterbox, slow motion, dialog bersih, judul & kredit | "Buatkan video sinematik dari potongan video ini" |
+| `talking-head-reel` | Satu raw take bicara ke kamera + satu reference = reel vertikal: jeda dipotong, audio HD bersih, background diganti studio kreator (matting), caption karaoke, hook text, kartu bernomor, progress pills, CTA card, cover frame; wajah/bahasa/gerakan tidak diubah | "Edit talking head ini jadi reel" (+ video + reference) |
 
 ## Gaya edit referensi (7)
 
@@ -78,6 +79,8 @@ REF-01 s.d. REF-05 juga di folder itu (karya pihak lain, jangan disebar sebagai 
 - REF-06/07 adaptasi konsep weiyu-vibevideo-skills karya 喂鱼 (sakuraoxo),
   CC BY-NC-SA 4.0: personal, non-komersial, wajib atribusi; file/skrip/aset repo itu
   tidak pernah dipakai (gagal cek risiko eksekusi + macOS/Remotion).
+- `talking-head-reel` adaptasi konsep panduan Vidit Mehrotra (@vdmsocial),
+  ditulis ulang kata-kata sendiri, tanpa file/teks aslinya.
 - Plugin CapCut dari CDN TikTok tidak dipasang (target Codex Desktop + red flag).
 - Skill/gaya baru yang Wildan tetapkan: tambahkan ke indeks ini, ke Database
   Referensi Edit Video, dan ke repo publik rotalogic-video-skills.

@@ -1,7 +1,7 @@
 # RotaLogic Video Skills
 
 Kumpulan skill edit & produksi video milik Wildan (RotaLogic) dalam satu repo:
-9 skill produksi video + 7 gaya edit referensi (REF-01 s.d. REF-07) + panduan
+10 skill produksi video + 7 gaya edit referensi (REF-01 s.d. REF-07) + panduan
 pipeline kerja. Mesin rendernya **HyperFrames** (dependensi eksternal, lihat
 [Kebutuhan mesin](#kebutuhan-mesin)).
 
@@ -43,6 +43,7 @@ dengan elemen lainnya, dan kekurangannya disebutkan apa adanya.
 | `repo-launch-video` | "Buatkan video rilis untuk repo ini" |
 | `vibevideo-weiyu` | Sama dengan REF-06 / REF-07 di atas |
 | `video-sinematik` | "Buatkan video sinematik dari potongan video ini" (film pendek drama 1–2 menit dari klip + SFX/VFX) |
+| `talking-head-reel` | "Edit talking head ini jadi reel" (+ video raw + reference; background studio, caption karaoke, kartu bernomor, CTA, cover) |
 
 ### 3. Yang terjadi sesudah perintah
 
@@ -73,6 +74,7 @@ rotalogic-video-skills/
 │   ├── wrapped-video/         gaya Spotify Wrapped
 │   ├── repo-launch-video/     video rilis dari repo software
 │   ├── video-sinematik/       film pendek sinematik/drama dari potongan klip
+│   ├── talking-head-reel/     raw take bicara ke kamera jadi reel vertikal
 │   └── aset-edit-video/       indeks induk semua skill + gaya REF
 ├── styles/
 │   ├── REF-01 … REF-07        panduan gaya edit (markdown)
@@ -109,6 +111,9 @@ Ringkasnya (detail di [`docs/atribusi-lisensi.md`](docs/atribusi-lisensi.md)):
   **sakuraoxo-clio/weiyu-vibevideo-skills** karya 喂鱼 (sakuraoxo),
   **CC BY-NC-SA 4.0**: personal, non-komersial, wajib atribusi. Tidak ada file,
   template, font, atau SFX dari repo itu di sini.
+- `talking-head-reel` adalah adaptasi konsep panduan talking-head reel edit
+  oleh **Vidit Mehrotra (@vdmsocial)**, ditulis ulang dengan kata-kata sendiri;
+  tidak ada teks/file dari panduan aslinya di sini.
 - `video-pembelajaran`, `video-sinematik`, `aset-edit-video`, dan panduan gaya
   REF-01 s.d. REF-05 adalah karya sendiri
   untuk Wildan/RotaLogic.
